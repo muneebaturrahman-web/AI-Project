@@ -1,0 +1,6 @@
+{
+  "name": "AI Helper Invention Pitch Showcase",
+  "description": "An innovation expo showcase deck presenting three unique futuristic AI helper inventions with vibrant visual descriptions, ironclad rules, and strategic market analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
